@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects - Full Stack Developer Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">DevPortfolio</div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Me</a></li>
+                <li><a href="projects.html" class="active">Projects</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Projects Hero Section -->
+    <section class="page-hero">
+        <div class="hero-content">
+            <h1>My Projects</h1>
+            <p>A showcase of my recent work and achievements</p>
+        </div>
+    </section>
+
+    <!-- Featured Project -->
+    <section class="featured-project">
+        <div class="container">
+            <h2 class="section-title">Featured Project</h2>
+            <div class="featured-content">
+                <div class="featured-image">
+                    <div class="project-placeholder">E-Commerce Platform Demo</div>
+                </div>
+                <div class="featured-info">
+                    <h3>Advanced E-Commerce Platform</h3>
+                    <p>A comprehensive e-commerce solution built with modern technologies, featuring real-time inventory management, secure payment processing, advanced analytics, and an intuitive admin dashboard. This project serves over 10,000 active users and processes millions in transactions annually.</p>
+                    
+                    <div class="featured-tech">
+                        <span class="tech-tag">React</span>
+                        <span class="tech-tag">Node.js</span>
+                        <span class="tech-tag">MongoDB</span>
+                        <span class="tech-tag">Stripe</span>
+                        <span class="tech-tag">AWS</span>
+                        <span class="tech-tag">Docker</span>
+                    </div>
+
+                    <div class="project-features">
+                        <h4>Key Features:</h4>
+                        <ul>
+                            <li>Real-time inventory tracking</li>
+                            <li>Secure payment gateway integration</li>
+                            <li>Advanced analytics dashboard</li>
+                            <li>Mobile-responsive design</li>
+                            <li>Multi-vendor support</li>
+                        </ul>
+                    </div>
+
+                    <div class="project-links">
+                        <a href="#" class="cta-button">Live Demo</a>
+                        <a href="#" class="cta-button secondary">GitHub</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- All Projects -->
+    <section class="projects">
+        <div class="container">
+            <h2 class="section-title">All Projects</h2>
+            
+            <!-- Project Filter -->
+            <div class="project-filter">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="web">Web Apps</button>
+                <button class="filter-btn" data-filter="mobile">Mobile</button>
+                <button class="filter-btn" data-filter="api">APIs</button>
+            </div>
+
+            <div class="projects-grid">
+                <div class="project-card" data-category="web">
+                    <div class="project-image">E-Commerce Platform</div>
+                    <div class="project-content">
+                        <h3>Modern E-Commerce Platform</h3>
+                        <p>A full-featured e-commerce solution with real-time inventory management, secure payment processing, and an intuitive admin dashboard.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">React</span>
+                            <span class="tech-tag">Node.js</span>
+                            <span class="tech-tag">MongoDB</span>
+                            <span class="tech-tag">Stripe</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="project-link">Live Demo</a>
+                            <a href="#" class="project-link">GitHub</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="web">
+                    <div class="project-image">Task Management App</div>
+                    <div class="project-content">
+                        <h3>Collaborative Task Manager</h3>
+                        <p>A team productivity app with real-time collaboration, project timelines, and comprehensive reporting features.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Vue.js</span>
+                            <span class="tech-tag">Express</span>
+                            <span class="tech-tag">Socket.io</span>
+                            <span class="tech-tag">PostgreSQL</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="project-link">Live Demo</a>
+                            <a href="#" class="project-link">GitHub</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="web">
+                    <div class="project-image">Weather Dashboard</div>
+                    <div class="project-content">
+                        <h3>Weather Analytics Dashboard</h3>
+                        <p>An interactive weather dashboard with historical data visualization, forecasting, and customizable location tracking.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Angular</span>
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">Chart.js</span>
+                            <span class="tech-tag">API</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="project-link">Live Demo</a>
+                            <a href="#" class="project-link">GitHub</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="mobile">
+                    <div class="project-image">Fitness Tracking App</div>
+                    <div class="project-content">
+                        <h3>Fitness Tracking Mobile App</h3>
+                        <p>A React Native mobile app for fitness tracking with workout plans, progress monitoring, and social features.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">React Native</span>
+                            <span class="tech-tag">Firebase</span>
+                            <span class="tech-tag">Redux</span>
+                            <span class="tech-tag">Charts</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="project-link">App Store</a>
+                            <a href="#" class="project-link">GitHub</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="api">
+                    <div class="project-image">RESTful API Service</div>
+                    <div class="project-content">
+                        <h3>Enterprise API Gateway</h3>
+                        <p>A scalable RESTful API service with authentication, rate limiting, and comprehensive documentation.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Node.js</span>
+                            <span class="tech-tag">Express</span>
+                            <span class="tech-tag">JWT</span>
+                            <span class="tech-tag">Swagger</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="project-link">Documentation</a>
+                            <a href="#" class="project-link">GitHub</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="web">
+                    <div class="project-image">Blog Management System</div>
+                    <div class="project-content">
+                        <h3>Content Management System</h3>
+                        <p>A full-featured CMS with rich text editing, media management, and SEO optimization tools.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">PHP</span>
+                            <span class="tech-tag">Laravel</span>
+                            <span class="tech-tag">MySQL</span>
+                            <span class="tech-tag">Bootstrap</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="project-link">Live Demo</a>
+                            <a href="#" class="project-link">GitHub</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Interested in Working Together?</h2>
+                <p>I'm always open to discussing new opportunities and exciting projects.</p>
+                <a href="contact.html" class="cta-button">Get In Touch</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 Deep Panchal. All rights reserved. Built with HTML & CSS</p>
+    </footer>
+</body>
+</html>
